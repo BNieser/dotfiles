@@ -15,6 +15,9 @@ and I will correct it.
 - [Deploying Hubble](./space/deploying_hubble.jpg) [link](https://www.flickr.com/photos/nasahubble/28331247955/in/album-72157670398668526/)
 - [Saturn](./space/saturn-farewell-pia21345.jpg) [link](https://science.nasa.gov/image-detail/amf-cda9ff2b-35bd-4a6f-9c87-de73faf68c94/)
 - [Saturn 2](./space/saturn_2.jpg) [link](https://science.nasa.gov/image-detail/amf-cda9ff2b-35bd-4a6f-9c87-de73faf68c94/)
+- [Earth](./space/ART002-E-25510.JPG) [link](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ART002&roll=E&frame=25510)
+- [Earth 2](./space/ART002-E-23590.JPG) [link](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ART002&roll=E&frame=23590)
+- [Moon Eclipse 1](./space/ART002-E-15971.JPG) [link](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ART002&roll=E&frame=15971)
 
 ## Linux Stuff
 
